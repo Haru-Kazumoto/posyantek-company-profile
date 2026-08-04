@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | Posyantek Kota Bekasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        leaf: {
+                            50: '#f2f8ec', 100: '#e2f0d3', 200: '#c7e2ab', 300: '#a6d17d',
+                            400: '#84bd54', 500: '#5f9a34', 600: '#4a7a28', 700: '#3b6021',
+                            800: '#2f4c1c', 900: '#284019',
+                        },
+                        gold: { 300: '#f5d876', 400: '#eec53f', 500: '#d9a71f' }
+                    },
+                    fontFamily: { sans: ['"Segoe UI"', 'system-ui', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-leaf-50 text-black font-sans">
+
+    <!-- ===== HEADER ===== -->
+    <header class="max-w-6xl mx-auto border border-leaf-300 mt-0 rounded-md overflow-hidden bg-leaf-200">
+        <div class="h-20 sm:h-24 flex items-center justify-center">
+            <p class="text-lg sm:text-2xl font-bold tracking-wide text-center px-4">POSYANTEK KOTA BEKASI</p>
+        </div>
+    </header>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="max-w-6xl mx-auto border border-leaf-300 border-t-0 mt-0 bg-white rounded-b-md">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 px-4 py-3">
+            <ul class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm sm:text-base font-medium">
+                <li><a href="index.html" class="text-leaf-700 hover:text-leaf-900 hover:underline">Beranda</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="tentang-kami.html" class="font-semibold text-leaf-900 underline">Tentang Kami</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="#" class="text-leaf-700 hover:text-leaf-900 hover:underline">Layanan</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="#" class="text-leaf-700 hover:text-leaf-900 hover:underline">Inovasi</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="galeri.html" class="text-leaf-700 hover:text-leaf-900 hover:underline">Galeri</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="#" class="text-leaf-700 hover:text-leaf-900 hover:underline">Hubungi Kami</a></li>
+            </ul>
+            <form class="flex items-stretch border border-leaf-300 rounded-md overflow-hidden w-full md:w-64 shrink-0">
+                <input type="text" placeholder="Pencarian"
+                    class="flex-1 px-3 py-1.5 text-sm outline-none placeholder-black/50">
+                <button type="submit"
+                    class="bg-gold-400 hover:bg-gold-500 px-3 flex items-center justify-center text-black">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </nav>
+
+    <!-- ===== MAIN LAYOUT ===== -->
+    <main class="max-w-6xl mx-auto px-3 sm:px-0 mt-4 pb-6">
+        <div class="grid grid-cols-1 md:grid-cols-[260px_1fr] gap-4">
+
+            <!-- ===== SIDEBAR ===== -->
+            <aside class="flex flex-col gap-4">
+                <div class="border border-leaf-300 rounded-xl bg-white p-4">
+                    <ul class="space-y-2 text-sm sm:text-base">
+                        <li><a href="#" class="hover:text-leaf-700 hover:underline">Data Posyantek Kota Bekasi</a></li>
+                        <li><a href="artikel.html" class="hover:text-leaf-700 hover:underline">Artikel</a></li>
+                        <li><a href="#" class="hover:text-leaf-700 hover:underline">Link Terkait</a></li>
+                    </ul>
+                </div>
+
+                <div class="border border-leaf-300 rounded-xl bg-white p-4 text-sm sm:text-base">
+                    <p class="font-semibold mb-2">Hubungi Kami :</p>
+                    <p class="mb-3">Posyantek Bekasi</p>
+                    <p class="font-semibold">Email :</p>
+                    <p class="mb-3 break-words">posyantekkotabekasi@gmail.com</p>
+                    <p><span class="font-semibold">WA :</span> 0811 130 874</p>
+                </div>
+
+                <div
+                    class="border border-leaf-400 rounded-lg bg-gold-300/30 h-20 flex items-center justify-center font-semibold">
+                    Banner</div>
+                <div
+                    class="border border-leaf-400 rounded-lg bg-gold-300/30 h-20 flex items-center justify-center font-semibold">
+                    Banner</div>
+                <div
+                    class="border border-leaf-400 rounded-lg bg-gold-300/30 h-20 flex items-center justify-center font-semibold">
+                    Banner</div>
+            </aside>
+
+            <!-- ===== CONTENT ===== -->
+            <section class="flex flex-col gap-4">
+
+                <!-- Intro -->
+                <div class="border border-leaf-300 rounded-xl bg-white p-5 sm:p-6">
+                    <h1 class="text-xl sm:text-2xl font-bold text-leaf-800 mb-1">Tentang Forum Posyantek Kota Bekasi
+                    </h1>
+                    <p class="text-xs text-black/60 mb-4">Didirikan / dibentuk melalui Ketetapan Wali Kota … Tahun 2025
+                    </p>
+                    <p class="text-sm sm:text-base text-black/80 leading-relaxed">
+                        Posyantek adalah singkatan dari Pos Pelayanan Teknologi Tepat Guna (TTG), yaitu lembaga
+                        pelayanan
+                        di tingkat desa atau kecamatan yang bertugas memberikan pelayanan, informasi, pendampingan, dan
+                        pengembangan teknologi yang sesuai dengan kebutuhan masyarakat. Teknologi Tepat Guna (TTG)
+                        adalah
+                        teknologi yang sederhana, mudah digunakan, ramah lingkungan, serta dapat meningkatkan
+                        kesejahteraan
+                        masyarakat.
+                    </p>
+                </div>
+
+                <!-- Apa itu TTG -->
+                <div class="border border-leaf-300 rounded-xl bg-white p-5 sm:p-6">
+                    <h2 class="text-lg sm:text-xl font-bold text-leaf-800 mb-3">Apa itu Teknologi Tepat Guna (TTG)?</h2>
+                    <p class="text-sm sm:text-base text-black/80 mb-3">TTG adalah teknologi yang:</p>
+                    <ul class="list-disc pl-5 space-y-1 text-sm sm:text-base text-black/80 mb-4">
+                        <li>Sesuai dengan kebutuhan masyarakat setempat</li>
+                        <li>Mudah dipelajari dan dipelihara</li>
+                        <li>Menggunakan sumber daya lokal</li>
+                        <li>Tidak merusak lingkungan</li>
+                        <li>Memberikan manfaat ekonomi dan sosial</li>
+                    </ul>
+                    <p class="text-sm sm:text-base font-semibold text-leaf-800 mb-2">Contoh TTG:</p>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm">
+                        <span class="border border-leaf-200 rounded-lg px-3 py-2 bg-leaf-50">Mesin pencacah pakan
+                            ternak</span>
+                        <span class="border border-leaf-200 rounded-lg px-3 py-2 bg-leaf-50">Alat pengering hasil
+                            pertanian</span>
+                        <span class="border border-leaf-200 rounded-lg px-3 py-2 bg-leaf-50">Kompor hemat energi</span>
+                        <span class="border border-leaf-200 rounded-lg px-3 py-2 bg-leaf-50">Teknologi pengolahan
+                            sampah</span>
+                        <span class="border border-leaf-200 rounded-lg px-3 py-2 bg-leaf-50">Alat pengolahan air
+                            bersih</span>
+                        <span class="border border-leaf-200 rounded-lg px-3 py-2 bg-leaf-50">Teknologi irigasi
+                            sederhana</span>
+                    </div>
+                </div>
+
+                <!-- Fungsi Posyantek -->
+                <div class="border border-leaf-300 rounded-xl bg-white p-5 sm:p-6">
+                    <h2 class="text-lg sm:text-xl font-bold text-leaf-800 mb-3">Fungsi Posyantek</h2>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <div>
+                            <p class="font-semibold">1. Pelayanan Teknis</p>
+                            <p class="text-black/70">Memberikan bantuan teknis terkait penerapan TTG kepada masyarakat.
+                            </p>
+                        </div>
+                        <div>
+                            <p class="font-semibold">2. Pusat Informasi</p>
+                            <p class="text-black/70">Menyediakan informasi mengenai berbagai jenis teknologi yang dapat
+                                dimanfaatkan masyarakat.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold">3. Promosi dan Sosialisasi</p>
+                            <p class="text-black/70">Memperkenalkan inovasi dan teknologi baru yang bermanfaat.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold">4. Pendampingan Masyarakat</p>
+                            <p class="text-black/70">Mendampingi kelompok masyarakat, UMKM, petani, dan pelaku usaha
+                                dalam penerapan TTG.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold">5. Penghubung (Fasilitator)</p>
+                            <p class="text-black/70">Menjembatani masyarakat dengan pemerintah, perguruan tinggi,
+                                peneliti, inventor, dan dunia usaha.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Forum Posyantek -->
+                <div class="border border-leaf-300 rounded-xl bg-white p-5 sm:p-6">
+                    <h2 class="text-lg sm:text-xl font-bold text-leaf-800 mb-3">Forum Posyantek</h2>
+                    <p class="text-sm sm:text-base text-black/80 leading-relaxed mb-4">
+                        Forum Posyantek adalah wadah komunikasi, koordinasi, dan kerja sama antar pengurus Posyantek,
+                        baik
+                        di tingkat kecamatan, kabupaten/kota, provinsi, maupun nasional. Forum ini dibentuk untuk
+                        memperkuat
+                        jaringan dan pengembangan Teknologi Tepat Guna.
+                    </p>
+                    <p class="text-sm sm:text-base font-semibold text-leaf-800 mb-2">Fungsi Forum Posyantek:</p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <div>
+                            <p class="font-semibold">1. Sarana Komunikasi dan Koordinasi</p>
+                            <p class="text-black/70">Menghubungkan Posyantek dari berbagai wilayah agar dapat saling
+                                bertukar informasi dan pengalaman.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold">2. Pertukaran Inovasi dan Teknologi</p>
+                            <p class="text-black/70">Menjadi tempat berbagi hasil inovasi, penelitian, dan penerapan TTG
+                                yang berhasil.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold">3. Pembinaan dan Peningkatan Kapasitas</p>
+                            <p class="text-black/70">Menyelenggarakan pelatihan, workshop, dan bimbingan teknis bagi
+                                pengurus Posyantek.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold">4. Advokasi dan Pengembangan Program</p>
+                            <p class="text-black/70">Mengusulkan program dan kebijakan pengembangan TTG kepada
+                                pemerintah daerah maupun pusat.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold">5. Membangun Kemitraan</p>
+                            <p class="text-black/70">Menjalin kerja sama dengan perguruan tinggi, dunia usaha, lembaga
+                                penelitian, dan organisasi masyarakat.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Perbandingan -->
+                <div class="border border-leaf-300 rounded-xl bg-white p-5 sm:p-6 overflow-x-auto">
+                    <h2 class="text-lg sm:text-xl font-bold text-leaf-800 mb-3">Posyantek vs Forum Posyantek</h2>
+                    <table class="w-full text-sm sm:text-base border-collapse min-w-[480px]">
+                        <thead>
+                            <tr class="bg-leaf-100 text-left">
+                                <th class="border border-leaf-200 px-3 py-2">Posyantek</th>
+                                <th class="border border-leaf-200 px-3 py-2">Forum Posyantek</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="border border-leaf-200 px-3 py-2">Lembaga pelayanan TTG di desa/kecamatan
+                                </td>
+                                <td class="border border-leaf-200 px-3 py-2">Wadah komunikasi dan koordinasi antar
+                                    Posyantek</td>
+                            </tr>
+                            <tr class="bg-leaf-50">
+                                <td class="border border-leaf-200 px-3 py-2">Melayani masyarakat secara langsung</td>
+                                <td class="border border-leaf-200 px-3 py-2">Mengembangkan jaringan dan kerja sama</td>
+                            </tr>
+                            <tr>
+                                <td class="border border-leaf-200 px-3 py-2">Fokus pada penerapan teknologi</td>
+                                <td class="border border-leaf-200 px-3 py-2">Fokus pada pembinaan dan pengembangan
+                                    Posyantek</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-sm sm:text-base text-black/80 leading-relaxed mt-4">
+                        Tujuan akhir dari Posyantek dan Forum Posyantek adalah meningkatkan kesejahteraan masyarakat
+                        melalui penerapan teknologi yang tepat, murah, mudah, dan bermanfaat.
+                    </p>
+                </div>
+
+                <!-- Struktur Organisasi -->
+                <div class="border border-leaf-300 rounded-xl bg-white p-5 sm:p-6">
+                    <h2 class="text-lg sm:text-xl font-bold text-leaf-800 mb-1">Struktur Organisasi Forum Posyantek
+                        Kecamatan</h2>
+                    <p class="text-xs sm:text-sm text-black/60 mb-4">Disusun berdasarkan pedoman pengelolaan Posyantek
+                        dan praktik yang umum diterapkan di berbagai daerah.</p>
+
+                    <div class="grid sm:grid-cols-2 gap-3">
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">1. Pembina</p>
+                            <p class="text-xs text-black/60 mb-1">Bupati/Wakil Bupati &amp; Kepala Dinas PMD
+                                (kabupaten), Camat (kecamatan)</p>
+                            <p class="text-sm text-black/70">Memberikan arahan kebijakan, pembinaan dan pengawasan,
+                                memfasilitasi dukungan anggaran dan program, serta menjadi penanggung jawab umum
+                                pengembangan Posyantek.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">2. Penasehat</p>
+                            <p class="text-xs text-black/60 mb-1">Akademisi, praktisi TTG, tokoh masyarakat, pelaku
+                                usaha</p>
+                            <p class="text-sm text-black/70">Memberikan masukan strategis dan pendampingan teknis,
+                                membantu pengembangan inovasi dan jejaring, serta menjadi mediator dalam kerja sama
+                                eksternal.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">3. Ketua</p>
+                            <p class="text-sm text-black/70">Memimpin seluruh kegiatan forum, menyusun program kerja dan
+                                anggaran, mengoordinasikan seluruh bidang, melakukan monitoring &amp; evaluasi, serta
+                                melapor kepada pemerintah daerah.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">4. Wakil Ketua</p>
+                            <p class="text-sm text-black/70">Membantu ketua dalam pelaksanaan program, menggantikan
+                                ketua bila berhalangan, dan mengawasi pelaksanaan kegiatan tiap bidang.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">5. Sekretaris</p>
+                            <p class="text-sm text-black/70">Mengelola administrasi organisasi, surat-menyurat, notulen
+                                rapat, arsip, dokumentasi, dan laporan kegiatan.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">6. Bendahara</p>
+                            <p class="text-sm text-black/70">Mengelola keuangan organisasi, menyusun RAB, mencatat
+                                pemasukan &amp; pengeluaran, membuat laporan pertanggungjawaban, dan mengelola
+                                inventaris.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">7. Bidang Pelayanan TTG</p>
+                            <p class="text-sm text-black/70">Memberikan pelayanan teknis TTG, mengidentifikasi kebutuhan
+                                masyarakat, konsultasi, dan pendampingan penerapan TTG.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">8. Bidang Pengembangan &amp; Inovasi</p>
+                            <p class="text-sm text-black/70">Mengembangkan inovasi TTG, melakukan kajian sederhana,
+                                menginventarisasi teknologi lokal, dan mendorong produk unggulan daerah.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">9. Bidang Kemitraan &amp; Usaha</p>
+                            <p class="text-sm text-black/70">Menjalin kerja sama dengan pemerintah, perguruan tinggi,
+                                dan swasta; mengembangkan jejaring pemasaran; mencari pendanaan; memfasilitasi kemitraan
+                                UMKM.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3">
+                            <p class="font-bold text-leaf-800 mb-1">10. Bidang Pelatihan &amp; Pemberdayaan</p>
+                            <p class="text-sm text-black/70">Menyelenggarakan pelatihan TTG, mendampingi masyarakat,
+                                meningkatkan kapasitas pengurus Posyantek desa, dan menyusun modul pelatihan.</p>
+                        </div>
+
+                        <div class="border border-leaf-200 rounded-lg p-3 sm:col-span-2">
+                            <p class="font-bold text-leaf-800 mb-1">11. Bidang Humas, Data, dan Publikasi</p>
+                            <p class="text-sm text-black/70">Mengelola media informasi &amp; publikasi,
+                                mendokumentasikan kegiatan, mengelola database inovasi dan inventor, menyusun profil
+                                &amp; laporan, serta mengelola website dan media sosial.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="border-t border-leaf-300 bg-leaf-100 mt-6">
+        <p class="text-center text-xs sm:text-sm py-4 text-black/70">
+            © Copyright 2026 – Support Univ. Bani Saleh – All rights reserved.
+        </p>
+    </footer>
+
+</body>
+
+</html>

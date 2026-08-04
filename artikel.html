@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel | Posyantek Kota Bekasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        leaf: {
+                            50: '#f2f8ec',
+                            100: '#e2f0d3',
+                            200: '#c7e2ab',
+                            300: '#a6d17d',
+                            400: '#84bd54',
+                            500: '#5f9a34',
+                            600: '#4a7a28',
+                            700: '#3b6021',
+                            800: '#2f4c1c',
+                            900: '#284019',
+                        },
+                        gold: {
+                            300: '#f5d876',
+                            400: '#eec53f',
+                            500: '#d9a71f',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Segoe UI"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-leaf-50 text-black font-sans">
+
+    <!-- ===== HEADER ===== -->
+    <header class="max-w-6xl mx-auto border border-leaf-300 mt-0 rounded-md overflow-hidden bg-leaf-200">
+        <div class="h-20 sm:h-24 flex items-center justify-center">
+            <p class="text-lg sm:text-2xl font-bold tracking-wide text-center px-4">POSYANTEK KOTA BEKASI</p>
+        </div>
+    </header>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="max-w-6xl mx-auto border border-leaf-300 border-t-0 mt-0 bg-white rounded-b-md">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 px-4 py-3">
+            <ul class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm sm:text-base font-medium">
+                <li><a href="index.html" class="text-leaf-700 hover:text-leaf-900 hover:underline">Beranda</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="tentang-kami.html" class="text-leaf-700 hover:text-leaf-900 hover:underline">Tentang
+                        Kami</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="#" class="text-leaf-700 hover:text-leaf-900 hover:underline">Layanan</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="#" class="text-leaf-700 hover:text-leaf-900 hover:underline">Inovasi</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="galeri.html" class="text-leaf-700 hover:text-leaf-900 hover:underline">Galeri</a></li>
+                <li class="text-leaf-300">|</li>
+                <li><a href="#" class="text-leaf-700 hover:text-leaf-900 hover:underline">Hubungi Kami</a></li>
+            </ul>
+            <form class="flex items-stretch border border-leaf-300 rounded-md overflow-hidden w-full md:w-64 shrink-0">
+                <input type="text" placeholder="Pencarian"
+                    class="flex-1 px-3 py-1.5 text-sm outline-none placeholder-black/50">
+                <button type="submit"
+                    class="bg-gold-400 hover:bg-gold-500 px-3 flex items-center justify-center text-black">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </nav>
+
+    <!-- ===== MAIN LAYOUT ===== -->
+    <main class="max-w-6xl mx-auto px-3 sm:px-0 mt-4 pb-6">
+        <div class="grid grid-cols-1 md:grid-cols-[260px_1fr] gap-4">
+
+            <!-- ===== SIDEBAR ===== -->
+            <aside class="flex flex-col gap-4">
+                <div class="border border-leaf-300 rounded-xl bg-white p-4">
+                    <ul class="space-y-2 text-sm sm:text-base">
+                        <li><a href="#" class="hover:text-leaf-700 hover:underline">Data Posyantek Kota Bekasi</a></li>
+                        <li><a href="artikel.html" class="font-semibold text-leaf-700 hover:underline">Artikel</a></li>
+                        <li><a href="#" class="hover:text-leaf-700 hover:underline">Link Terkait</a></li>
+                    </ul>
+                </div>
+
+                <div class="border border-leaf-300 rounded-xl bg-white p-4 text-sm sm:text-base">
+                    <p class="font-semibold mb-2">Hubungi Kami :</p>
+                    <p class="mb-3">Posyantek Bekasi</p>
+                    <p class="font-semibold">Email :</p>
+                    <p class="mb-3 break-words">posyantekkotabekasi@gmail.com</p>
+                    <p><span class="font-semibold">WA :</span> 0811 130 874</p>
+                </div>
+
+                <div
+                    class="border border-leaf-400 rounded-lg bg-gold-300/30 h-20 flex items-center justify-center font-semibold">
+                    Banner</div>
+                <div
+                    class="border border-leaf-400 rounded-lg bg-gold-300/30 h-20 flex items-center justify-center font-semibold">
+                    Banner</div>
+                <div
+                    class="border border-leaf-400 rounded-lg bg-gold-300/30 h-20 flex items-center justify-center font-semibold">
+                    Banner</div>
+            </aside>
+
+            <!-- ===== CONTENT: DAFTAR ARTIKEL ===== -->
+            <section class="flex flex-col gap-4">
+                <div class="border border-leaf-300 rounded-xl bg-white p-5">
+                    <h1 class="text-xl sm:text-2xl font-bold text-leaf-800 mb-1">Artikel</h1>
+                    <p class="text-sm text-black/60">Kumpulan berita dan artikel seputar Posyantek Kota Bekasi.</p>
+                </div>
+
+                <!-- Artikel 1 -->
+                <article class="border border-leaf-300 rounded-xl bg-white p-5 hover:shadow-sm transition-shadow">
+                    <span
+                        class="inline-block bg-gold-300/50 text-black text-xs font-semibold px-2.5 py-1 rounded-full mb-2">8
+                        Juni 2026</span>
+                    <h2 class="text-base sm:text-lg font-bold text-leaf-800 leading-snug mb-1">
+                        <a href="https://faktaintegritas.id/dukung-folu-net-sink-2030-posyantek-mekar-berseri-kotabaru-gelar-pelatihan-pengolahan-limbah-jadi-biogas-dan-eco-enzyme"
+                            target="_blank" rel="noopener" class="hover:underline">
+                            Dukung FOLU Net Sink 2030, Posyantek 'Mekar Berseri' Kotabaru Gelar Pelatihan Pengolahan
+                            Limbah Jadi Biogas dan Eco Enzyme
+                        </a>
+                    </h2>
+                    <p class="text-xs text-black/60 mb-2">Oleh Tatang Hidayat</p>
+                    <a href="https://faktaintegritas.id/dukung-folu-net-sink-2030-posyantek-mekar-berseri-kotabaru-gelar-pelatihan-pengolahan-limbah-jadi-biogas-dan-eco-enzyme"
+                        target="_blank" rel="noopener"
+                        class="inline-flex items-center gap-1 text-sm text-leaf-700 hover:text-leaf-900 hover:underline">
+                        Baca selengkapnya
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </a>
+                </article>
+
+                <!-- Artikel 2 -->
+                <article class="border border-leaf-300 rounded-xl bg-white p-5 hover:shadow-sm transition-shadow">
+                    <span
+                        class="inline-block bg-gold-300/50 text-black text-xs font-semibold px-2.5 py-1 rounded-full mb-2">17
+                        Juni 2026</span>
+                    <h2 class="text-base sm:text-lg font-bold text-leaf-800 leading-snug mb-1">
+                        <a href="https://faktaintegritas.id/geliat-kota-bekasi-menuju-kota-inovasi-kampus-ubs-gandeng-fk-posyantek-garap-aplikasi-layanan-publik/"
+                            target="_blank" rel="noopener" class="hover:underline">
+                            Geliat Kota Bekasi Menuju Kota Inovasi: Kampus UBS Gandeng FK Posyantek Garap Aplikasi
+                            Layanan Publik
+                        </a>
+                    </h2>
+                    <a href="https://faktaintegritas.id/geliat-kota-bekasi-menuju-kota-inovasi-kampus-ubs-gandeng-fk-posyantek-garap-aplikasi-layanan-publik/"
+                        target="_blank" rel="noopener"
+                        class="inline-flex items-center gap-1 text-sm text-leaf-700 hover:text-leaf-900 hover:underline">
+                        Baca selengkapnya
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </a>
+                </article>
+
+                <!-- Artikel 3 (halaman detail internal) -->
+                <article class="border border-leaf-300 rounded-xl bg-white p-5 hover:shadow-sm transition-shadow">
+                    <span
+                        class="inline-block bg-gold-300/50 text-black text-xs font-semibold px-2.5 py-1 rounded-full mb-2">25
+                        Juni 2026</span>
+                    <h2 class="text-base sm:text-lg font-bold text-leaf-800 leading-snug mb-1">
+                        <a href="artikel-detail.html" class="hover:underline">
+                            Hari Lingkungan Hidup Sedunia, Juni 2026: Saatnya Teknisi AC Kuasai 5 Kompetensi Utama
+                            Bertransformasi Menjadi Praktisi AC "Herlink"
+                        </a>
+                    </h2>
+                    <p class="text-xs text-black/60 mb-2">Oleh Tatang Hidayat, M.Si</p>
+                    <p class="text-sm text-black/70 mb-2">
+                        Momentum Hari Lingkungan Hidup Sedunia menjadi pengingat pentingnya teknisi AC menguasai lima
+                        kompetensi utama — dari teknologi inverter, penanganan refrigeran ramah lingkungan, hingga
+                        sertifikasi resmi BNSP — demi transformasi menjadi praktisi AC yang hemat energi dan ramah
+                        lingkungan.
+                    </p>
+                    <a href="artikel-detail.html"
+                        class="inline-flex items-center gap-1 text-sm text-leaf-700 hover:text-leaf-900 hover:underline">
+                        Baca selengkapnya
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </a>
+                </article>
+
+            </section>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="border-t border-leaf-300 bg-leaf-100 mt-6">
+        <p class="text-center text-xs sm:text-sm py-4 text-black/70">
+            © Copyright 2026 – Support Univ. Bani Saleh – All rights reserved.
+        </p>
+    </footer>
+
+</body>
+
+</html>
